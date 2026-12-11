@@ -82,8 +82,6 @@ An overview of respondents by age, geographical location and education level.
 
 
 
-
-
 **Project Report**
 
 Following the provided template, the final presentation's purpose was to bring together the methodology, analysis, visualisations, dashboards and key findings. It also discusses how these findings could be useful when making decisions around skill development, hiring and training.
